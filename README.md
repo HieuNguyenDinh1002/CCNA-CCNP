@@ -92,8 +92,3 @@ Test failover:
 | Shutdown Tunnel1 trên Router-Bien-1A | A-B vẫn thông qua tunnel khác |
 
 Sự cố thường gặp: Port-channel không lên thì kiểm tra cấu hình trunk hai đầu. Tunnel không lên thì ping IP WAN của peer trước.
-
-## 5. Giới hạn của bản tối giản
-
-Bản này không có xác thực OSPF/HSRP/BGP, root guard, BPDU guard, giới hạn VLAN trên trunk, HSRP track và iBGP. Khi một Core mất cả 2 uplink, nó vẫn giữ Active và chuyển traffic qua VLAN 99.
-PSK dùng chung `0.0.0.0` chỉ phù hợp cho lab. Không dùng cấu hình này cho mạng thật.
